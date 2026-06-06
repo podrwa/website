@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="$PODRWA — Oracle-gated export commodity vaults on Solana. MENA investors subscribe via KSA SPV in SAR or USD. Powered by the Proof of Dirt Oracle.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="$PODRWA — Export Commodity Vaults | podrwa.com">
+    <meta property="og:description" content="Solana smart contract vaults for tokenized agricultural export cycles. MENA investors. KSA SPV. Oracle-verified.">
+    <meta property="og:url" content="https://podrwa.com/">
+    <meta property="og:site_name" content="PODRWA">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@proofofdirt">
+    <meta name="twitter:title" content="$PODRWA — Export Commodity Vaults | podrwa.com">
+    <meta name="theme-color" content="#C8962A">
+    <link rel="canonical" href="https://podrwa.com/">
+    <title>$PODRWA — Export Commodity Vaults | podrwa.com</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --soil:    #1A120B;
+            --earth:   #2C1F14;
+            --loam:    #3D2B1F;
+            --harvest: #C8962A;
+            --sprout:  #6BAA75;
+            --sky:     #4A8FA8;
+            --cream:   #F5EFE6;
+            --mist:    #B8A898;
+            --fog:     #786860;
+            --border:  rgba(255,255,255,0.08);
+        }
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body { background: var(--soil); color: var(--cream); font-family: 'Syne', sans-serif; line-height: 1.6; overflow-x: hidden; }
+
+        /* NAV */
+        nav {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 24px 60px; border-bottom: 1px solid var(--border);
+            position: sticky; top: 0; z-index: 100;
+            background: rgba(26,18,11,0.92); backdrop-filter: blur(16px);
+        }
+        .nav-logo {
+            font-family: 'DM Serif Display', serif; font-size: 1.3rem;
+            color: var(--harvest); text-decoration: none; letter-spacing: -0.01em;
+        }
+        .nav-logo em { font-style: italic; color: var(--sprout); }
+        .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+        .nav-links a { color: var(--mist); text-decoration: none; font-size: 0.82rem; letter-spacing: 0.08em; transition: color 0.2s; }
+        .nav-links a:hover { color: var(--cream); }
+        .nav-cta {
+            background: var(--harvest) !important; color: var(--soil) !important;
+            padding: 8px 20px; border-radius: 3px; font-weight: 700;
+        }
+        .nav-cta:hover { background: #E0AB35 !important; }
+        .nav-pod { font-size: 0.72rem !important; color: var(--fog) !important; }
+        .nav-pod:hover { color: var(--mist) !important; }
+
+        /* HERO */
+        .hero {
+            padding: 110px 60px 90px;
+            background: linear-gradient(135deg, #0D1510 0%, #1A120B 60%, #120D08 100%);
+            border-bottom: 1px solid var(--border);
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute; inset: 0;
+            background: radial-gradient(ellipse 80% 60% at 100% 50%, rgba(107,170,117,0.07) 0%, transparent 60%),
+                        radial-gradient(ellipse 60% 80% at 0% 80%, rgba(200,150,42,0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        .hero-token {
+            font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem;
+            color: var(--sprout); letter-spacing: 0.22em; margin-bottom: 24px;
+            text-transform: uppercase; position: relative;
+        }
+        .hero h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(3.2rem, 6vw, 5.8rem);
+            line-height: 0.95; letter-spacing: -0.02em; margin-bottom: 28px;
+            position: relative;
+        }
+        .hero h1 em { font-style: italic; color: var(--sprout); }
+        .hero-sub {
+            color: var(--mist); font-size: 1.05rem;
+            max-width: 560px; line-height: 1.78; margin-bottom: 44px;
+            position: relative;
+        }
+        .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; position: relative; }
+        .btn-primary {
+            background: var(--harvest); color: var(--soil);
+            padding: 14px 32px; border-radius: 3px; font-weight: 700;
+            font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase;
+            text-decoration: none; transition: all 0.2s; font-family: 'Syne', sans-serif;
+        }
+        .btn-primary:hover { background: #E0AB35; transform: translateY(-2px); }
+        .btn-outline {
+            border: 1px solid rgba(245,239,230,0.2); color: var(--mist);
+            padding: 14px 32px; border-radius: 3px; font-weight: 600;
+            font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase;
+            text-decoration: none; transition: all 0.2s; font-family: 'Syne', sans-serif;
+        }
+        .btn-outline:hover { border-color: rgba(245,239,230,0.5); color: var(--cream); transform: translateY(-2px); }
+
+        /* NOTICE BANNER */
+        .notice {
+            background: rgba(200,150,42,0.1); border: 1px solid rgba(200,150,42,0.25);
+            border-radius: 4px; padding: 16px 24px; margin: 0 60px;
+            font-size: 0.85rem; color: var(--mist); line-height: 1.65;
+        }
+        .notice strong { color: var(--harvest); }
+        .notice a { color: var(--sprout); }
+
+        /* SECTIONS */
+        .section { padding: 80px 60px; }
+        .section + .section { border-top: 1px solid var(--border); }
+        .section-label {
+            font-family: 'IBM Plex Mono', monospace; font-size: 0.65rem;
+            letter-spacing: 0.22em; text-transform: uppercase;
+            color: var(--sprout); margin-bottom: 20px;
+        }
+        h2 { font-family: 'DM Serif Display', serif; font-size: clamp(2rem, 3.5vw, 2.8rem); margin-bottom: 32px; line-height: 1.1; }
+        h2 em { font-style: italic; }
+        p.lead { color: var(--mist); font-size: 0.95rem; max-width: 640px; line-height: 1.78; margin-bottom: 8px; }
+
+        /* CAPITAL FLOW */
+        .flow-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; margin-top: 32px; }
+        .flow-step { background: var(--earth); padding: 32px 24px; position: relative; }
+        .flow-step::after {
+            content: '→'; position: absolute; right: -14px; top: 50%;
+            transform: translateY(-50%); color: var(--sprout); font-size: 1.2rem; z-index: 1;
+        }
+        .flow-step:last-child::after { display: none; }
+        .flow-num { font-family: 'IBM Plex Mono', monospace; font-size: 0.62rem; color: var(--fog); letter-spacing: 0.15em; margin-bottom: 12px; }
+        .flow-icon { font-size: 1.8rem; margin-bottom: 12px; }
+        .flow-title { font-weight: 700; font-size: 0.95rem; margin-bottom: 8px; }
+        .flow-desc { font-size: 0.82rem; color: var(--mist); line-height: 1.6; }
+
+        /* VAULT DEMO */
+        .vault-demo {
+            background: var(--earth); border-radius: 8px;
+            padding: 36px; border: 1px solid var(--border);
+            max-width: 500px;
+        }
+        .vault-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 24px; }
+        .vault-id { font-family: 'IBM Plex Mono', monospace; font-size: 0.62rem; color: var(--fog); }
+        .vault-status { background: #1D3020; color: var(--sprout); font-family: 'IBM Plex Mono', monospace; font-size: 0.62rem; padding: 4px 10px; border-radius: 3px; }
+        .vault-name { font-family: 'DM Serif Display', serif; font-size: 1.7rem; margin-bottom: 8px; line-height: 1.1; }
+        .vault-location { font-size: 0.82rem; color: var(--fog); margin-bottom: 28px; }
+        .vault-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+        .vm-label { font-family: 'IBM Plex Mono', monospace; font-size: 0.58rem; color: var(--fog); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 4px; }
+        .vm-value { font-family: 'DM Serif Display', serif; font-size: 1.5rem; }
+        .vm-value.green { color: var(--sprout); }
+        .vm-value.gold  { color: var(--harvest); }
+        .vault-track { height: 4px; background: var(--loam); border-radius: 2px; margin-bottom: 8px; overflow: hidden; }
+        .vault-fill { height: 100%; background: linear-gradient(90deg, var(--sprout), var(--sky)); border-radius: 2px; width: 68%; }
+        .vault-progress-label { font-family: 'IBM Plex Mono', monospace; font-size: 0.62rem; color: var(--fog); }
+
+        /* KSA SPV */
+        .spv-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 32px; }
+        .spv-card { background: var(--loam); padding: 28px 24px; }
+        .spv-label { font-family: 'IBM Plex Mono', monospace; font-size: 0.62rem; color: #9B7820; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 10px; }
+        .spv-title { font-family: 'DM Serif Display', serif; font-size: 1.7rem; margin-bottom: 8px; }
+        .spv-desc { font-size: 0.85rem; color: var(--mist); line-height: 1.65; }
+
+        /* LIEN */
+        .lien-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: start; }
+        .lien-steps { display: flex; flex-direction: column; gap: 2px; }
+        .lien-step { display: flex; gap: 20px; align-items: flex-start; background: var(--earth); padding: 24px 28px; }
+        .lien-icon { font-size: 1.6rem; flex-shrink: 0; }
+        .lien-title { font-weight: 700; margin-bottom: 6px; font-size: 0.93rem; }
+        .lien-desc { font-size: 0.85rem; color: var(--mist); line-height: 1.65; }
+
+        /* BOUNTIES */
+        .bounty-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 32px; }
+        .bounty-card { background: var(--earth); padding: 32px 28px; }
+        .bounty-id { font-family: 'IBM Plex Mono', monospace; font-size: 0.62rem; color: var(--fog); margin-bottom: 12px; }
+        .bounty-title { font-family: 'DM Serif Display', serif; font-size: 1.4rem; margin-bottom: 12px; line-height: 1.2; }
+        .bounty-desc { font-size: 0.85rem; color: var(--mist); line-height: 1.65; margin-bottom: 20px; }
+        .bounty-reward { font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; color: var(--harvest); margin-bottom: 16px; }
+        .bounty-link { font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sprout); text-decoration: none; transition: opacity 0.2s; }
+        .bounty-link:hover { opacity: 0.75; }
+
+        /* FOOTER */
+        footer { border-top: 1px solid var(--border); padding: 48px 60px; }
+        .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 48px; }
+        .footer-brand { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--harvest); margin-bottom: 10px; }
+        .footer-brand em { font-style: italic; color: var(--sprout); }
+        .footer-desc { font-size: 0.82rem; color: var(--fog); line-height: 1.65; max-width: 320px; }
+        .footer-links-col h4 { font-family: 'IBM Plex Mono', monospace; font-size: 0.6rem; color: var(--fog); letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 14px; }
+        .footer-links-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+        .footer-links-col a { color: var(--fog); text-decoration: none; font-size: 0.83rem; transition: color 0.2s; }
+        .footer-links-col a:hover { color: var(--mist); }
+        .footer-bottom { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border); font-family: 'IBM Plex Mono', monospace; font-size: 0.6rem; color: var(--fog); }
+        .footer-bottom span.eth  { color: var(--sprout); }
+        .footer-bottom span.ksa  { color: var(--harvest); }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            nav { padding: 20px 24px; }
+            .nav-links { display: none; }
+            .notice { margin: 0 24px; }
+            .hero, .section { padding: 64px 24px; }
+            .flow-grid, .spv-grid, .bounty-grid { grid-template-columns: 1fr; }
+            .flow-step::after { display: none; }
+            .lien-grid { grid-template-columns: 1fr; }
+            footer { padding: 48px 24px; }
+            .footer-inner { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a class="nav-logo" href="/">$PODRWA — Export <em>Vaults</em></a>
+    <ul class="nav-links">
+        <li><a href="#flow">Capital Flow</a></li>
+        <li><a href="#spv">KSA SPV</a></li>
+        <li><a href="#bounties">Build</a></li>
+        <li><a href="https://github.com/podrwa" class="nav-cta">GitHub ↗</a></li>
+        <li><a href="https://proofofdirt.com" class="nav-pod">↗ proofofdirt.com</a></li>
+    </ul>
+</nav>
+
+<!-- NOTICE -->
+<div style="padding: 20px 0 0">
+    <div class="notice">
+        <strong>Status: Pre-launch.</strong> PODRWA vaults go live after the <a href="https://github.com/proofofdirt/pod-oracle">POD Oracle</a> demonstrates 95% accuracy against MENA commodity spot prices. Oracle development is active — see <a href="https://proofofdirt.com">proofofdirt.com</a>. Smart contract development and auditing begins now. Contact <a href="mailto:[email protected]">[email protected]</a> to get involved.
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+    <div class="hero-token">$PODRWA — Export RWA Token · Solana · github.com/podrwa</div>
+    <h1>Oracle-Gated<br>Export <em>Commodity</em><br>Vaults</h1>
+    <p class="hero-sub">Solana smart contract vaults representing tokenized agricultural export cycles — animal feed crops, live animals, and Halal carcass meat from Ethiopia to MENA markets. Every payment release gated by satellite oracle. MENA investors subscribe via our KSA-registered SPV in SAR or USD.</p>
+    <div class="hero-actions">
+        <a href="#flow" class="btn-primary">Explore the Architecture</a>
+        <a href="https://github.com/podrwa" class="btn-outline">Build on GitHub ↗</a>
+    </div>
+</section>
+
+<!-- CAPITAL FLOW -->
+<section class="section" id="flow">
+    <div class="section-label">Capital Flow Architecture</div>
+    <h2>From MENA investor to <em>physical field</em>.</h2>
+    <p class="lead">Ethiopian law prohibits USDC/stablecoin transactions. The vault is a state machine and audit log — not a payment rail. All capital into Ethiopia flows as fiat bank wire.</p>
+    <div class="flow-grid">
+        <div class="flow-step">
+            <div class="flow-num">STEP 01</div>
+            <div class="flow-icon">💰</div>
+            <div class="flow-title">Investor Subscribes</div>
+            <div class="flow-desc">MENA investors subscribe via PODRWA SPV Ltd (KSA) in SAR or USD — fiat, off-chain, full KYC/AML. SPV mints $PODRWA receipt tokens to investor wallet on Solana.</div>
+        </div>
+        <div class="flow-step">
+            <div class="flow-num">STEP 02</div>
+            <div class="flow-icon">🛰️</div>
+            <div class="flow-title">Oracle Verifies</div>
+            <div class="flow-desc">POD Oracle confirms agricultural activity via Sentinel-1 SAR + NDVI. Confidence ≥ 0.85 required. Contract farming compliance status verified. PDA written immutably to Solana.</div>
+        </div>
+        <div class="flow-step">
+            <div class="flow-num">STEP 03</div>
+            <div class="flow-icon">🚜</div>
+            <div class="flow-title">In-Kind Deployment</div>
+            <div class="flow-desc">Vault approves tranche → SPV executes fiat wire to Ethiopian bank partner → Turmi Technologies routes capital in-kind to subcontractors. Zero cash reaches the farmer directly.</div>
+        </div>
+        <div class="flow-step">
+            <div class="flow-num">STEP 04</div>
+            <div class="flow-icon">📈</div>
+            <div class="flow-title">Settlement + Buyback</div>
+            <div class="flow-desc">Export proceeds retained by PODRWA SPV KSA in USD/SAR. Investors settle in hard currency. $PODRWA tokens burned. Protocol fee triggers $DIRT AMM buyback on Solana.</div>
+        </div>
+    </div>
+</section>
+
+<!-- VAULT DEMO + LIEN -->
+<section class="section" style="background: var(--earth);" id="vaults">
+    <div class="section-label">Vault Structure</div>
+    <h2>Equipment &amp; livestock liens. <em>On-chain.</em></h2>
+    <div class="lien-grid">
+        <div class="lien-steps">
+            <div class="lien-step">
+                <div class="lien-icon">📝</div>
+                <div>
+                    <div class="lien-title">Equipment Financed via Vault Pool</div>
+                    <div class="lien-desc">Irrigation systems, tractors, processing equipment, and livestock financed through smart contract vaults. Turmi Technologies PLC registered as legal lien holder under Ethiopian jurisdiction.</div>
+                </div>
+            </div>
+            <div class="lien-step">
+                <div class="lien-icon">📡</div>
+                <div>
+                    <div class="lien-title">Oracle Utilization Tracking</div>
+                    <div class="lien-desc">IoT ear tags on livestock and GPS on equipment feed directly into the POD Oracle. Track operational hours, utilization, and animal health. All data verified on-chain before any tranche releases.</div>
+                </div>
+            </div>
+            <div class="lien-step">
+                <div class="lien-icon">📉</div>
+                <div>
+                    <div class="lien-title">Automated Lien Reduction</div>
+                    <div class="lien-desc">Export-yield deductions from each completed cycle systematically reduce the outstanding lien balance recorded on-chain. Farm operators and investors track payoff progress in real-time on Solana.</div>
+                </div>
+            </div>
+            <div class="lien-step">
+                <div class="lien-icon">🎉</div>
+                <div>
+                    <div class="lien-title">Full Title Transfer to Producer</div>
+                    <div class="lien-desc">Once financing debt clears, Turmi legally dissolves the lien. Complete, unencumbered asset ownership transfers to the farm operator or cooperative — boosting their on-chain export credit score.</div>
+                </div>
+            </div>
+        </div>
+        <div>
+            <div class="vault-demo">
+                <div class="vault-header">
+                    <div class="vault-id">VAULT #POD-0042-ETH · ILLUSTRATIVE</div>
+                    <div class="vault-status">● ACTIVE</div>
+                </div>
+                <div class="vault-name">Omo Valley Sorghum<br>Animal Feed Export — S1 2026</div>
+                <div class="vault-location">📍 Turmi District, SNNP Region, Ethiopia · Export → KSA Market</div>
+                <div class="vault-metrics">
+                    <div>
+                        <div class="vm-label">Pool Size</div>
+                        <div class="vm-value gold">$52,000</div>
+                    </div>
+                    <div>
+                        <div class="vm-label">Target APY</div>
+                        <div class="vm-value green">13.8%</div>
+                    </div>
+                    <div>
+                        <div class="vm-label">Farm Size</div>
+                        <div class="vm-value">100 ha</div>
+                    </div>
+                    <div>
+                        <div class="vm-label">Est. Harvest</div>
+                        <div class="vm-value">Nov 2026</div>
+                    </div>
+                </div>
+                <div class="vault-track"><div class="vault-fill"></div></div>
+                <div class="vault-progress-label">74% Funded · SAR Plowing Oracle Confirmed ✓ · Settlement: SAR/USD via KSA SPV</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- KSA SPV -->
+<section class="section" id="spv">
+    <div class="section-label" style="color: #9B7820">KSA Settlement Layer</div>
+    <h2>PODRWA SPV Ltd — <em>Kingdom of Saudi Arabia</em></h2>
+    <p class="lead">A Special Purpose Vehicle registered in the Kingdom of Saudi Arabia, bridging MENA investor capital into the $PODRWA Solana contracts and retaining hard-currency export proceeds for investor settlement.</p>
+    <div class="spv-grid">
+        <div class="spv-card">
+            <div class="spv-label">Subscriptions</div>
+            <div class="spv-title">SAR / USD</div>
+            <div class="spv-desc">MENA investors subscribe in Saudi Riyal or USD — no crypto on-ramp required. Full KYC/AML compliance under SAMA regulation. Gulf family offices, DFIs, and Islamic finance institutions.</div>
+        </div>
+        <div class="spv-card">
+            <div class="spv-label">Forex Retention</div>
+            <div class="spv-title">Offshore</div>
+            <div class="spv-desc">Export proceeds received directly in KSA in hard currency — before any Ethiopian Birr conversion. Insulates investors from devaluation risk and Ethiopian forex controls.</div>
+        </div>
+        <div class="spv-card">
+            <div class="spv-label">Structure</div>
+            <div class="spv-title">Shariah</div>
+            <div class="spv-desc">In-kind financing model is naturally Murabaha-compatible. Formal Shariah advisory certification in progress — designed to unlock Islamic banking capital and takaful insurance coverage.</div>
+        </div>
+    </div>
+</section>
+
+<!-- BOUNTIES -->
+<section class="section" style="background: var(--earth);" id="bounties">
+    <div class="section-label">Open Bounties</div>
+    <h2>Build the <em>vault infrastructure.</em></h2>
+    <p class="lead">All code published open-source at <a href="https://github.com/podrwa" style="color:var(--sprout)">github.com/podrwa</a>. Core builders earn Streamflow-vested $DIRT allocations in addition to the $DIRT bounty reward. Contact <a href="mailto:[email protected]" style="color:var(--sprout)">[email protected]</a> before starting.</p>
+    <div class="bounty-grid">
+        <div class="bounty-card">
+            <div class="bounty-id">BOUNTY-003 · contracts/escrow · Solana/Anchor Required</div>
+            <div class="bounty-title">$PODRWA Escrow Contracts + SPV Bridge Interface</div>
+            <div class="bounty-desc">Build the $PODRWA export vault state machine on Solana using Anchor. Oracle-gated — payments only release when the POD Oracle PDA confirms agricultural activity at confidence ≥ 0.85. Must emit tranche events that trigger SPV fiat wire operations.</div>
+            <div class="bounty-reward">REWARD: 60,000 $DIRT + Streamflow vesting (core builder)</div>
+            <a href="https://github.com/podrwa/podrwa/blob/main/bounties/ESCROW-003.md" class="bounty-link">View Full Spec →</a>
+        </div>
+        <div class="bounty-card">
+            <div class="bounty-id">BOUNTY-008 · contracts/spv-bridge · Solana/Anchor Required</div>
+            <div class="bounty-title">KSA SPV Subscription Receipt Bridge</div>
+            <div class="bounty-desc">Build the on-chain module that issues $PODRWA tokens to investors on Solana when PODRWA SPV Ltd (KSA) confirms a fiat subscription has been received. Investor receipt layer only — no payment flow into Ethiopia. SAMA-regulated SAR/USD conversion partner coordination required.</div>
+            <div class="bounty-reward">REWARD: 50,000 $DIRT + Streamflow vesting (core builder)</div>
+            <a href="https://github.com/podrwa/podrwa/blob/main/bounties/BRIDGE-008.md" class="bounty-link">View Full Spec →</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-inner">
+        <div>
+            <div class="footer-brand">$PODRWA — Export <em>Vaults</em></div>
+            <div class="footer-desc">Oracle-gated export commodity vaults on Solana. Part of the Proof of Dirt ecosystem. All smart contract code open-source at github.com/podrwa.</div>
+        </div>
+        <div class="footer-links-col">
+            <h4>Protocol</h4>
+            <ul>
+                <li><a href="#flow">Capital Flow</a></li>
+                <li><a href="#vaults">Vault Structure</a></li>
+                <li><a href="#spv">KSA SPV</a></li>
+                <li><a href="https://github.com/podrwa/podrwa/blob/main/docs/architecture.md">Architecture Docs</a></li>
+            </ul>
+        </div>
+        <div class="footer-links-col">
+            <h4>Build</h4>
+            <ul>
+                <li><a href="#bounties">Open Bounties</a></li>
+                <li><a href="https://github.com/podrwa">GitHub — github.com/podrwa</a></li>
+                <li><a href="https://github.com/proofofdirt/pod-oracle">POD Oracle (dependency)</a></li>
+                <li><a href="mailto:[email protected]">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-links-col">
+            <h4>Ecosystem</h4>
+            <ul>
+                <li><a href="https://proofofdirt.com">Proof of Dirt</a></li>
+                <li><a href="https://proofofdirt.com/oracle">POD Oracle</a></li>
+                <li><a href="https://proofofdirt.com/bounties">$DIRT Bounties</a></li>
+                <li><a href="https://github.com/proofofdirt">github.com/proofofdirt</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2026 PODRWA Initiative · Operations: <span class="eth">Turmi Technologies PLC</span>, Ethiopia · Capital: <span class="ksa">PODRWA SPV Ltd</span>, KSA · Oracle: <a href="https://proofofdirt.com" style="color:var(--fog)">proofofdirt.com</a>
+    </div>
+</footer>
+
+</body>
+</html>
